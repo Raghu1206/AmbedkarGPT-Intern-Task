@@ -51,3 +51,6 @@ pip install -r requirements.txt
 
 4. Run the application
 python main.py
+
+🎯 Results
+<img width="1437" height="645" alt="Screenshot 2025-11-18 212044" src="https://github.com/user-attachments/assets/e536190d-d1fd-4120-b45e-df5367bcbcd3" />
